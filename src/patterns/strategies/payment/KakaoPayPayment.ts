@@ -2,7 +2,6 @@ import type { IPaymentStrategy } from './IPaymentStrategy.ts';
 
 export class KakaoPayPayment implements IPaymentStrategy {
     name = "카카오페이";
-
     processPayment(amount: number): { success: boolean; log: string } {
         console.log(`[KakaoPay] ${amount}원 QR 생성...`);
         return {
